@@ -1,22 +1,5 @@
 {
-  "active_incidents": [
-    {
-      "affected_components": [
-        "rwppv331jlwc"
-      ],
-      "id": "3vbyqgnswwxq",
-      "impact": "major",
-      "latest_update": "Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible.",
-      "latest_update_id": "7d8r8dpq7ymm",
-      "latest_update_sha12": "a1894055e90a",
-      "name": "Claude for Microsoft 365 add-in missing for some users",
-      "resolved_at": null,
-      "started_at": "2026-11-24T00:10:40Z",
-      "status": "monitoring",
-      "updated_at": "2026-11-27T19:48:22Z",
-      "url": "https://stspg.io/ffdq2qfv8frk"
-    }
-  ],
+  "active_incidents": [],
   "components": [
     {
       "group": null,
@@ -64,8 +47,8 @@
       "group": null,
       "id": "rwppv331jlwc",
       "name": "claude.ai",
-      "status": "degraded_performance",
-      "updated_at": "2026-11-27T10:40:12Z"
+      "status": "operational",
+      "updated_at": "2026-11-30T20:45:25Z"
     },
     {
       "group": "Claude on Cloud Platforms",
@@ -83,18 +66,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:966fa191f8e686056c8feb67e88f5ab74153e359ea07dd65f26beda3a05c905e",
-    "elapsed_ms": 65,
+    "content_hash": "sha256:92779bde296e27ec36555a9cbff6b9073f8d37f8f9048d846929a49858920e4e",
+    "elapsed_ms": 93,
     "error": null,
-    "etag": "W/\"eb882d8139fc85407098dbcc9e3a3f9c\"",
-    "fetched_at": "2026-11-27T22:50:06Z",
+    "etag": "W/\"d5a7aee0b61135dc007961a2a8925af1\"",
+    "fetched_at": "2026-11-30T22:06:45Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "Partially Degraded Service",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   },
   "provider": "anthropic",
   "provider_name": "Anthropic",

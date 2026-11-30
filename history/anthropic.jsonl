@@ -91,3 +91,6 @@
 {"at":"2026-11-24T09:42:29Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"3vbyqgnswwxq","provider":"anthropic","to":"investigating"}
 {"at":"2026-11-25T22:39:38Z","change_type":"incident_updated","component_id":null,"from":"investigating","incident_id":"3vbyqgnswwxq","provider":"anthropic","to":"identified"}
 {"at":"2026-11-27T22:50:06Z","change_type":"incident_updated","component_id":null,"from":"identified","incident_id":"3vbyqgnswwxq","provider":"anthropic","to":"monitoring"}
+{"at":"2026-11-30T22:06:45Z","change_type":"overall_indicator","component_id":null,"from":"minor","incident_id":null,"provider":"anthropic","to":"none"}
+{"at":"2026-11-30T22:06:45Z","change_type":"component_status","component_id":"rwppv331jlwc","from":"degraded_performance","incident_id":null,"provider":"anthropic","to":"operational"}
+{"at":"2026-11-30T22:06:45Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"3vbyqgnswwxq","provider":"anthropic","to":"resolved"}
