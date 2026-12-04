@@ -1,5 +1,34 @@
 {
-  "active_incidents": [],
+  "active_incidents": [
+    {
+      "affected_components": [],
+      "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
+      "impact": "none",
+      "latest_update": "Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
+      "latest_update_id": "01M9194VB4TZWNHTAD2B3JEFXD",
+      "latest_update_sha12": "6268b4f09002",
+      "name": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "resolved_at": null,
+      "started_at": "2026-12-04T19:10:39Z",
+      "status": "monitoring",
+      "updated_at": "2026-12-04T19:40:22Z",
+      "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+    },
+    {
+      "affected_components": [],
+      "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
+      "impact": "minor",
+      "latest_update": "We’re investigating elevated error rates affecting requests to the Agents API.",
+      "latest_update_id": "01M91KSA0G4PVJJKDERQVP2HHF",
+      "latest_update_sha12": "d0a3ffc4e5a1",
+      "name": "Elevated error rates in the Agents API",
+      "resolved_at": null,
+      "started_at": "2026-12-04T22:46:18Z",
+      "status": "investigating",
+      "updated_at": "2026-12-04T22:46:18Z",
+      "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
+    }
+  ],
   "components": [
     {
       "group": null,
@@ -166,7 +195,7 @@
       "group": null,
       "id": "01M3Q6W0264T1RJS1YEM47CAQJ",
       "name": "Agents",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-10-16T20:01:40Z"
     },
     {
@@ -178,18 +207,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:622cd046df373224afaa878fa14cbe3b559b7bb04ca8264557fadeac6606f18e",
-    "elapsed_ms": 294,
+    "content_hash": "sha256:9bbf46bc4c9ec87014aaf5fa57bdcde0aa584a3c991e18d8f9bb61156e720110",
+    "elapsed_ms": 235,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-11-26T22:56:20Z",
+    "fetched_at": "2026-12-04T22:59:29Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "All Systems Operational",
-    "indicator": "none"
+    "description": "Partial System Degradation",
+    "indicator": "minor"
   },
   "provider": "openai",
   "provider_name": "OpenAI",
