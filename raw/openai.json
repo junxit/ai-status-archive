@@ -233,6 +233,33 @@
       "impact": "minor",
       "incident_updates": [
         {
+          "body": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
+          "created_at": "2026-12-05T00:29:23Z",
+          "display_at": "2026-12-05T00:29:23Z",
+          "id": "01M91SP1YDJ67VXKB5V987CB77",
+          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
+          "status": "monitoring",
+          "updated_at": "2026-12-05T00:29:23Z"
+        },
+        {
+          "body": "We’re continuing to investigate elevated error rates in the Agents API. We’ll update as we know more.",
+          "created_at": "2026-12-04T23:47:18Z",
+          "display_at": "2026-12-04T23:47:18Z",
+          "id": "01M91Q904GBBXCJ03EPFCGQ1KR",
+          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
+          "status": "investigating",
+          "updated_at": "2026-12-04T23:47:18Z"
+        },
+        {
+          "body": "We’re continuing to investigate elevated error rates in the Agents API. We’ll update as we know more.",
+          "created_at": "2026-12-04T23:16:30Z",
+          "display_at": "2026-12-04T23:16:30Z",
+          "id": "01M91NGKERVRN65QWEB1DM3EVG",
+          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
+          "status": "investigating",
+          "updated_at": "2026-12-04T23:16:30Z"
+        },
+        {
           "body": "We’re investigating elevated error rates affecting requests to the Agents API.",
           "created_at": "2026-12-04T22:46:18Z",
           "display_at": "2026-12-04T22:46:18Z",
@@ -242,10 +269,11 @@
           "updated_at": "2026-12-04T22:46:18Z"
         }
       ],
+      "monitoring_at": "2026-12-05T00:29:23Z",
       "name": "Elevated error rates in the Agents API",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
-      "status": "investigating",
-      "updated_at": "2026-12-04T22:46:18Z"
+      "status": "monitoring",
+      "updated_at": "2026-12-05T00:29:23Z"
     },
     {
       "created_at": "2026-12-04T19:10:39Z",
@@ -281,7 +309,7 @@
   "page": {
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
-    "updated_at": "2026-12-04T22:46:18Z",
+    "updated_at": "2026-12-05T00:29:23Z",
     "url": "https://status.openai.com/"
   },
   "status": {

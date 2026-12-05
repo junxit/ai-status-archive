@@ -18,14 +18,14 @@
       "affected_components": [],
       "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
       "impact": "minor",
-      "latest_update": "We’re investigating elevated error rates affecting requests to the Agents API.",
-      "latest_update_id": "01M91KSA0G4PVJJKDERQVP2HHF",
-      "latest_update_sha12": "d0a3ffc4e5a1",
+      "latest_update": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
+      "latest_update_id": "01M91SP1YDJ67VXKB5V987CB77",
+      "latest_update_sha12": "5c6e08a5c4f8",
       "name": "Elevated error rates in the Agents API",
       "resolved_at": null,
       "started_at": "2026-12-04T22:46:18Z",
-      "status": "investigating",
-      "updated_at": "2026-12-04T22:46:18Z",
+      "status": "monitoring",
+      "updated_at": "2026-12-05T00:29:23Z",
       "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
     }
   ],
@@ -207,11 +207,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:9bbf46bc4c9ec87014aaf5fa57bdcde0aa584a3c991e18d8f9bb61156e720110",
-    "elapsed_ms": 235,
+    "content_hash": "sha256:b54a242a8dc3e1c6d5d75788e2bcd460641c7051a441795d11dd22a05cfc337d",
+    "elapsed_ms": 254,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-04T22:59:29Z",
+    "fetched_at": "2026-12-05T04:10:18Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
