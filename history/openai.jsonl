@@ -286,3 +286,6 @@
 {"at":"2026-12-04T22:59:29Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M917EE0Y1DMFPWYC5PNV4KP1","provider":"openai","to":"monitoring"}
 {"at":"2026-12-04T22:59:29Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M91KSA0G2CSC3N9HSRBXSWJC","provider":"openai","to":"investigating"}
 {"at":"2026-12-05T04:10:18Z","change_type":"incident_updated","component_id":null,"from":"investigating","incident_id":"01M91KSA0G2CSC3N9HSRBXSWJC","provider":"openai","to":"monitoring"}
+{"at":"2026-12-05T21:20:29Z","change_type":"overall_indicator","component_id":null,"from":"minor","incident_id":null,"provider":"openai","to":"none"}
+{"at":"2026-12-05T21:20:29Z","change_type":"component_status","component_id":"01M3Q6W0264T1RJS1YEM47CAQJ","from":"degraded_performance","incident_id":null,"provider":"openai","to":"operational"}
+{"at":"2026-12-05T21:20:29Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M91KSA0G2CSC3N9HSRBXSWJC","provider":"openai","to":"resolved"}

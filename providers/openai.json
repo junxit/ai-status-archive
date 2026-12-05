@@ -13,20 +13,6 @@
       "status": "monitoring",
       "updated_at": "2026-12-04T19:40:22Z",
       "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
-    },
-    {
-      "affected_components": [],
-      "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-      "impact": "minor",
-      "latest_update": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
-      "latest_update_id": "01M91SP1YDJ67VXKB5V987CB77",
-      "latest_update_sha12": "5c6e08a5c4f8",
-      "name": "Elevated error rates in the Agents API",
-      "resolved_at": null,
-      "started_at": "2026-12-04T22:46:18Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-05T00:29:23Z",
-      "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
     }
   ],
   "components": [
@@ -195,7 +181,7 @@
       "group": null,
       "id": "01M3Q6W0264T1RJS1YEM47CAQJ",
       "name": "Agents",
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-10-16T20:01:40Z"
     },
     {
@@ -207,18 +193,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:b54a242a8dc3e1c6d5d75788e2bcd460641c7051a441795d11dd22a05cfc337d",
-    "elapsed_ms": 254,
+    "content_hash": "sha256:54deaf4bb77fd9f1aca8235f8a00c7e886595b8e5ddd9e5ce729d2fcfa60bba3",
+    "elapsed_ms": 169,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-05T04:10:18Z",
+    "fetched_at": "2026-12-05T21:20:29Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "Partial System Degradation",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   },
   "provider": "openai",
   "provider_name": "OpenAI",
