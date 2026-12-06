@@ -13,20 +13,6 @@
       "status": "monitoring",
       "updated_at": "2026-12-04T19:40:22Z",
       "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
-    },
-    {
-      "affected_components": [],
-      "id": "01M94FTRJS73YW2AP7XEB4WSES",
-      "impact": "minor",
-      "latest_update": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.\n\nWe are working on implementing a mitigation.",
-      "latest_update_id": "01M94FTRJS5V76V982JYF2W3CA",
-      "latest_update_sha12": "2a78053b2c20",
-      "name": "Delayed sign-in verification in ChatGPT",
-      "resolved_at": null,
-      "started_at": "2026-12-06T01:34:55Z",
-      "status": "identified",
-      "updated_at": "2026-12-06T01:34:55Z",
-      "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES"
     }
   ],
   "components": [
@@ -34,7 +20,7 @@
       "group": null,
       "id": "01JMXBNJXG1S2D9V65P1ZZTD94",
       "name": "Login",
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-10-16T20:01:40Z"
     },
     {
@@ -207,18 +193,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:e6752f7d212c66dc04a10a03176f4a9a8257c9eb2a2760b8a04001e008032c51",
-    "elapsed_ms": 284,
+    "content_hash": "sha256:54deaf4bb77fd9f1aca8235f8a00c7e886595b8e5ddd9e5ce729d2fcfa60bba3",
+    "elapsed_ms": 229,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-06T02:27:25Z",
+    "fetched_at": "2026-12-06T10:42:37Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "Partial System Degradation",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   },
   "provider": "openai",
   "provider_name": "OpenAI",
