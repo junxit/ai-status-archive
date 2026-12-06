@@ -289,3 +289,6 @@
 {"at":"2026-12-05T21:20:29Z","change_type":"overall_indicator","component_id":null,"from":"minor","incident_id":null,"provider":"openai","to":"none"}
 {"at":"2026-12-05T21:20:29Z","change_type":"component_status","component_id":"01M3Q6W0264T1RJS1YEM47CAQJ","from":"degraded_performance","incident_id":null,"provider":"openai","to":"operational"}
 {"at":"2026-12-05T21:20:29Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M91KSA0G2CSC3N9HSRBXSWJC","provider":"openai","to":"resolved"}
+{"at":"2026-12-06T02:27:25Z","change_type":"overall_indicator","component_id":null,"from":"none","incident_id":null,"provider":"openai","to":"minor"}
+{"at":"2026-12-06T02:27:25Z","change_type":"component_status","component_id":"01JMXBNJXG1S2D9V65P1ZZTD94","from":"operational","incident_id":null,"provider":"openai","to":"degraded_performance"}
+{"at":"2026-12-06T02:27:25Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M94FTRJS73YW2AP7XEB4WSES","provider":"openai","to":"identified"}
