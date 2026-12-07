@@ -1,34 +1,5 @@
 {
-  "active_incidents": [
-    {
-      "affected_components": [],
-      "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
-      "impact": "none",
-      "latest_update": "Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
-      "latest_update_id": "01M9194VB4TZWNHTAD2B3JEFXD",
-      "latest_update_sha12": "6268b4f09002",
-      "name": "Intermittent errors starting and resuming Codex Cloud tasks",
-      "resolved_at": null,
-      "started_at": "2026-12-04T19:10:39Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-04T19:40:22Z",
-      "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
-    },
-    {
-      "affected_components": [],
-      "id": "01M9771AXPCZWVY3RR7NRE11N6",
-      "impact": "minor",
-      "latest_update": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "latest_update_id": "01M97766DYVA8KBJYDVYMF071H",
-      "latest_update_sha12": "b4fcc5292d7c",
-      "name": "Elevated errors with ChatGPT conversations",
-      "resolved_at": null,
-      "started_at": "2026-12-07T02:58:56Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-07T03:01:35Z",
-      "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
-    }
-  ],
+  "active_incidents": [],
   "components": [
     {
       "group": null,
@@ -207,11 +178,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:5499d7058f90b6e928c09ae454922d49f5bc9300fb865513ea6e355a4bf9bb2b",
-    "elapsed_ms": 283,
+    "content_hash": "sha256:622cd046df373224afaa878fa14cbe3b559b7bb04ca8264557fadeac6606f18e",
+    "elapsed_ms": 239,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-07T09:01:15Z",
+    "fetched_at": "2026-12-07T22:43:38Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
