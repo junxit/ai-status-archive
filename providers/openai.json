@@ -13,6 +13,20 @@
       "status": "monitoring",
       "updated_at": "2026-12-04T19:40:22Z",
       "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+    },
+    {
+      "affected_components": [],
+      "id": "01M9771AXPCZWVY3RR7NRE11N6",
+      "impact": "minor",
+      "latest_update": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "latest_update_id": "01M97766DYVA8KBJYDVYMF071H",
+      "latest_update_sha12": "b4fcc5292d7c",
+      "name": "Elevated errors with ChatGPT conversations",
+      "resolved_at": null,
+      "started_at": "2026-12-07T02:58:56Z",
+      "status": "monitoring",
+      "updated_at": "2026-12-07T03:01:35Z",
+      "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
     }
   ],
   "components": [
@@ -193,11 +207,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:54deaf4bb77fd9f1aca8235f8a00c7e886595b8e5ddd9e5ce729d2fcfa60bba3",
-    "elapsed_ms": 229,
+    "content_hash": "sha256:5499d7058f90b6e928c09ae454922d49f5bc9300fb865513ea6e355a4bf9bb2b",
+    "elapsed_ms": 283,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-06T10:42:37Z",
+    "fetched_at": "2026-12-07T09:01:15Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true

@@ -295,3 +295,4 @@
 {"at":"2026-12-06T10:42:37Z","change_type":"overall_indicator","component_id":null,"from":"minor","incident_id":null,"provider":"openai","to":"none"}
 {"at":"2026-12-06T10:42:37Z","change_type":"component_status","component_id":"01JMXBNJXG1S2D9V65P1ZZTD94","from":"degraded_performance","incident_id":null,"provider":"openai","to":"operational"}
 {"at":"2026-12-06T10:42:37Z","change_type":"incident_resolved","component_id":null,"from":"identified","incident_id":"01M94FTRJS73YW2AP7XEB4WSES","provider":"openai","to":"resolved"}
+{"at":"2026-12-07T09:01:15Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M9771AXPCZWVY3RR7NRE11N6","provider":"openai","to":"monitoring"}
