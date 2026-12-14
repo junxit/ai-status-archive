@@ -1,5 +1,20 @@
 {
-  "active_incidents": [],
+  "active_incidents": [
+    {
+      "affected_components": [],
+      "id": "01M9RNR3B60NGC52DM88NQ673R",
+      "impact": "minor",
+      "latest_update": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "latest_update_id": "01M9RPG0MPGNEFAHBBW6JCKTN2",
+      "latest_update_sha12": "b4fcc5292d7c",
+      "name": "Elevated error rates in ChatGPT, Codex",
+      "resolved_at": null,
+      "started_at": "2026-12-13T21:43:07Z",
+      "status": "monitoring",
+      "updated_at": "2026-12-13T21:56:13Z",
+      "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+    }
+  ],
   "components": [
     {
       "group": null,
@@ -145,7 +160,7 @@
       "group": null,
       "id": "01KX45G1SH21AX5DT93D4HMF0P",
       "name": "ChatGPT Work",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -171,18 +186,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:bdaf4a64e045fcf0d3bc353baa3b7710f465a9804f453cce88639b31895341f3",
-    "elapsed_ms": 262,
+    "content_hash": "sha256:3c9f09ff914ba11e23838da87ceedefe64f08b049b5773ed703dbb37c7be0f2f",
+    "elapsed_ms": 246,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-11T00:35:49Z",
+    "fetched_at": "2026-12-14T01:51:47Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "All Systems Operational",
-    "indicator": "none"
+    "description": "Partial System Degradation",
+    "indicator": "minor"
   },
   "provider": "openai",
   "provider_name": "OpenAI",
