@@ -5,13 +5,13 @@
       "id": "01M9RNR3B60NGC52DM88NQ673R",
       "impact": "minor",
       "latest_update": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "latest_update_id": "01M9RPG0MPGNEFAHBBW6JCKTN2",
+      "latest_update_id": "01M9TF6S486X0KJJNB30K8F59D",
       "latest_update_sha12": "b4fcc5292d7c",
       "name": "Elevated error rates in ChatGPT, Codex",
       "resolved_at": null,
       "started_at": "2026-12-13T21:43:07Z",
       "status": "monitoring",
-      "updated_at": "2026-12-13T21:56:13Z",
+      "updated_at": "2026-12-14T14:31:39Z",
       "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
     }
   ],
@@ -55,63 +55,63 @@
       "group": null,
       "id": "01JMXBRMFE4MAP2BHSJNZ787WX",
       "name": "Images",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFE5ESNNV8JDHVCGSRD",
       "name": "Batch",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFE6N2NNT7DG6XZQ6PW",
       "name": "Chat Completions",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFEKVBWKK82B44QFMCE",
       "name": "Audio",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFEMZK0HPK19RYET250",
       "name": "Fine-tuning",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFEQW613TFE89F45035",
       "name": "Realtime",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFESJCBGJR10PDD3WCQ",
       "name": "Files",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFEV0AJ0VVS68N9CD6R",
       "name": "Embeddings",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01JMXBRMFEVZ7E0X9GD9FWR9WX",
       "name": "Moderations",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -125,7 +125,7 @@
       "group": null,
       "id": "01JP8CD9JR3HR6Y7G4Q75N4DVW",
       "name": "Responses",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -139,7 +139,7 @@
       "group": null,
       "id": "01JSM5RTJWHRWDTS6Q604VEW3B",
       "name": "Login",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -167,30 +167,30 @@
       "group": null,
       "id": "01M3Q6W0262E8VW5DE1MJMMN0T",
       "name": "Decisions",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01M3Q6W0264T1RJS1YEM47CAQJ",
       "name": "Agents",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
       "group": null,
       "id": "01M534EG9N1SYV22NNJPRGYESP",
       "name": "Live",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     }
   ],
   "fetch": {
-    "content_hash": "sha256:3c9f09ff914ba11e23838da87ceedefe64f08b049b5773ed703dbb37c7be0f2f",
-    "elapsed_ms": 246,
+    "content_hash": "sha256:3a142e55d20d0fed6c0689477b08fc376d13ad1bf96ea5af67f18ddc7f651e6f",
+    "elapsed_ms": 160,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-14T01:51:47Z",
+    "fetched_at": "2026-12-14T16:25:46Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true

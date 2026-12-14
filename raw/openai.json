@@ -6,7 +6,7 @@
       "name": "Chat Completions",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 0,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -15,7 +15,7 @@
       "name": "Responses",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 1,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -24,7 +24,7 @@
       "name": "Agents",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 2,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -33,7 +33,7 @@
       "name": "Decisions",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 3,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -42,7 +42,7 @@
       "name": "Fine-tuning",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 4,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -51,7 +51,7 @@
       "name": "Embeddings",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 5,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -60,7 +60,7 @@
       "name": "Images",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 6,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -69,7 +69,7 @@
       "name": "Batch",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 7,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -78,7 +78,7 @@
       "name": "Audio",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 8,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -87,7 +87,7 @@
       "name": "Moderations",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 9,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -96,7 +96,7 @@
       "name": "Realtime",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 10,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -105,7 +105,7 @@
       "name": "Files",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 11,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -114,7 +114,7 @@
       "name": "Login",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 12,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -123,7 +123,7 @@
       "name": "Live",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 13,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -225,6 +225,24 @@
       "incident_updates": [
         {
           "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+          "created_at": "2026-12-14T14:27:17Z",
+          "display_at": "2026-12-14T14:31:39Z",
+          "id": "01M9TF6S486X0KJJNB30K8F59D",
+          "incident_id": "01M9RNR3B60NGC52DM88NQ673R",
+          "status": "monitoring",
+          "updated_at": "2026-12-14T14:31:39Z"
+        },
+        {
+          "body": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation.",
+          "created_at": "2026-12-14T14:19:48Z",
+          "display_at": "2026-12-14T14:21:27Z",
+          "id": "01M9TES26PS0ZWFY935ZK6Z8KZ",
+          "incident_id": "01M9RNR3B60NGC52DM88NQ673R",
+          "status": "identified",
+          "updated_at": "2026-12-14T14:21:27Z"
+        },
+        {
+          "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
           "created_at": "2026-12-13T21:56:13Z",
           "display_at": "2026-12-13T21:56:13Z",
           "id": "01M9RPG0MPGNEFAHBBW6JCKTN2",
@@ -246,13 +264,13 @@
       "name": "Elevated error rates in ChatGPT, Codex",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "status": "monitoring",
-      "updated_at": "2026-12-13T21:56:13Z"
+      "updated_at": "2026-12-14T14:31:39Z"
     }
   ],
   "page": {
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
-    "updated_at": "2026-12-13T21:56:13Z",
+    "updated_at": "2026-12-14T14:31:39Z",
     "url": "https://status.openai.com/"
   },
   "status": {
