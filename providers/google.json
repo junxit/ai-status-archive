@@ -319,7 +319,7 @@
     {
       "group": null,
       "id": "s0huLpuA7LiYVMlVc8lv",
-      "name": "Agents on Agent Platform",
+      "name": "Agents on Gemini platform",
       "status": "operational",
       "updated_at": null
     },
@@ -402,13 +402,13 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:b9afd1dc797fc31d6e12e37fde19525e7e57d7c9e84c8ff5ab4a70df8d03d272",
-    "elapsed_ms": 161,
+    "content_hash": "sha256:3dcc04e50ebc7802a6987d6ab075200bb07c9f11d0b4c5b12ba8642aeee1f682",
+    "elapsed_ms": 72,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-10-20T16:58:25Z",
+    "fetched_at": "2026-12-15T12:54:12Z",
     "http_status": 200,
-    "last_modified": "Tue, 20 Oct 2026 16:56:48 GMT",
+    "last_modified": "Tue, 15 Dec 2026 12:52:28 GMT",
     "ok": true
   },
   "overall": {
