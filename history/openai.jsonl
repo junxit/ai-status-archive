@@ -342,3 +342,5 @@
 {"at":"2026-12-16T06:14:04Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M9VE1PE09RNXST33PT0ZTXPT","provider":"openai","to":"resolved"}
 {"at":"2026-12-16T06:14:04Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M9WHGEF3X6GW7EP189WBZ7A3","provider":"openai","to":"resolved"}
 {"at":"2026-12-16T06:14:04Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M9XP3AVEKE64AMNNWTR9T4TC","provider":"openai","to":"identified"}
+{"at":"2026-12-16T17:16:45Z","change_type":"overall_indicator","component_id":null,"from":"minor","incident_id":null,"provider":"openai","to":"none"}
+{"at":"2026-12-16T17:16:45Z","change_type":"incident_resolved","component_id":null,"from":"identified","incident_id":"01M9XP3AVEKE64AMNNWTR9T4TC","provider":"openai","to":"resolved"}

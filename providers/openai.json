@@ -1,20 +1,5 @@
 {
-  "active_incidents": [
-    {
-      "affected_components": [],
-      "id": "01M9XP3AVEKE64AMNNWTR9T4TC",
-      "impact": "minor",
-      "latest_update": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
-      "latest_update_id": "01M9Y90T4PKFY8NRZSRW29RK3T",
-      "latest_update_sha12": "66837c2acee6",
-      "name": "Some private plugin skills may not load in ChatGPT",
-      "resolved_at": null,
-      "started_at": "2026-12-15T20:25:28Z",
-      "status": "identified",
-      "updated_at": "2026-12-16T01:56:12Z",
-      "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
-    }
-  ],
+  "active_incidents": [],
   "components": [
     {
       "group": null,
@@ -186,18 +171,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:b600438df78c0be919f0ad4bbde494444071b873449d324ef29c431e95a12cec",
-    "elapsed_ms": 228,
+    "content_hash": "sha256:bdaf4a64e045fcf0d3bc353baa3b7710f465a9804f453cce88639b31895341f3",
+    "elapsed_ms": 234,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-16T06:14:04Z",
+    "fetched_at": "2026-12-16T17:16:45Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "Partial System Degradation",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   },
   "provider": "openai",
   "provider_name": "OpenAI",
