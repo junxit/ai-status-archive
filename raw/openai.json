@@ -15,7 +15,7 @@
       "name": "Responses",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 1,
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -132,7 +132,7 @@
       "name": "Conversations",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 14,
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -186,7 +186,7 @@
       "name": "File uploads",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 20,
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -219,79 +219,39 @@
   ],
   "incidents": [
     {
-      "created_at": "2026-12-15T09:46:00Z",
-      "id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+      "created_at": "2026-12-15T20:25:28Z",
+      "id": "01M9XP3AVEKE64AMNNWTR9T4TC",
       "impact": "minor",
       "incident_updates": [
         {
-          "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-          "created_at": "2026-12-15T10:48:20Z",
-          "display_at": "2026-12-15T10:52:01Z",
-          "id": "01M9WN2K2TH9C739QM2Y0K3Q9G",
-          "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
-          "status": "monitoring",
-          "updated_at": "2026-12-15T10:52:01Z"
-        },
-        {
-          "body": "We’re continuing to work on the mitigation. Thank you for your patience.",
-          "created_at": "2026-12-15T10:20:50Z",
-          "display_at": "2026-12-15T10:22:53Z",
-          "id": "01M9WKG73FR2456QM9NPKN8602",
-          "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+          "body": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
+          "created_at": "2026-12-16T01:56:12Z",
+          "display_at": "2026-12-16T01:56:12Z",
+          "id": "01M9Y90T4PKFY8NRZSRW29RK3T",
+          "incident_id": "01M9XP3AVEKE64AMNNWTR9T4TC",
           "status": "identified",
-          "updated_at": "2026-12-15T10:22:53Z"
+          "updated_at": "2026-12-16T01:56:12Z"
         },
         {
-          "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
-          "created_at": "2026-12-15T09:46:01Z",
-          "display_at": "2026-12-15T09:49:00Z",
-          "id": "01M9WHGEZEJ127TDBEK139BMX2",
-          "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
-          "status": "investigating",
-          "updated_at": "2026-12-15T09:49:00Z"
+          "body": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
+          "created_at": "2026-12-15T20:25:28Z",
+          "display_at": "2026-12-15T20:25:28Z",
+          "id": "01M9XP3AX4G1B1N7T3BX1MPX5A",
+          "incident_id": "01M9XP3AVEKE64AMNNWTR9T4TC",
+          "status": "identified",
+          "updated_at": "2026-12-15T20:25:28Z"
         }
       ],
-      "monitoring_at": "2026-12-15T10:52:01Z",
-      "name": "Elevated errors with Responses API background mode",
+      "name": "Some private plugin skills may not load in ChatGPT",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
-      "status": "monitoring",
-      "updated_at": "2026-12-15T10:52:01Z"
-    },
-    {
-      "created_at": "2026-12-14T23:26:17Z",
-      "id": "01M9VE1PE09RNXST33PT0ZTXPT",
-      "impact": "minor",
-      "incident_updates": [
-        {
-          "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-          "created_at": "2026-12-15T01:35:11Z",
-          "display_at": "2026-12-15T01:35:11Z",
-          "id": "01M9VNDMNCCQ8DXN7D8QAMHY0X",
-          "incident_id": "01M9VE1PE09RNXST33PT0ZTXPT",
-          "status": "monitoring",
-          "updated_at": "2026-12-15T01:35:11Z"
-        },
-        {
-          "body": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files.",
-          "created_at": "2026-12-14T23:26:17Z",
-          "display_at": "2026-12-14T23:26:17Z",
-          "id": "01M9VE1PEY98K1C3WYTFRG0F5N",
-          "incident_id": "01M9VE1PE09RNXST33PT0ZTXPT",
-          "status": "investigating",
-          "updated_at": "2026-12-14T23:26:17Z"
-        }
-      ],
-      "monitoring_at": "2026-12-15T01:35:11Z",
-      "name": "Delays opening and sharing files in ChatGPT",
-      "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
-      "status": "monitoring",
-      "updated_at": "2026-12-15T01:35:11Z"
+      "status": "identified",
+      "updated_at": "2026-12-16T01:56:12Z"
     }
   ],
   "page": {
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
-    "updated_at": "2026-12-15T10:52:01Z",
+    "updated_at": "2026-12-16T01:56:12Z",
     "url": "https://status.openai.com/"
   },
   "status": {

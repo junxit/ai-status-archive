@@ -336,3 +336,9 @@
 {"at":"2026-12-15T12:54:09Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M9RNR3B60NGC52DM88NQ673R","provider":"openai","to":"resolved"}
 {"at":"2026-12-15T12:54:09Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M9VE1PE09RNXST33PT0ZTXPT","provider":"openai","to":"monitoring"}
 {"at":"2026-12-15T12:54:09Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M9WHGEF3X6GW7EP189WBZ7A3","provider":"openai","to":"monitoring"}
+{"at":"2026-12-16T06:14:04Z","change_type":"component_status","component_id":"01JMXBNJXG1YMQPPCPCQX3MPA2","from":"degraded_performance","incident_id":null,"provider":"openai","to":"operational"}
+{"at":"2026-12-16T06:14:04Z","change_type":"component_status","component_id":"01JMXBNJXGV1T5GT2M9XA83XNG","from":"degraded_performance","incident_id":null,"provider":"openai","to":"operational"}
+{"at":"2026-12-16T06:14:04Z","change_type":"component_status","component_id":"01JP8CD9JR3HR6Y7G4Q75N4DVW","from":"degraded_performance","incident_id":null,"provider":"openai","to":"operational"}
+{"at":"2026-12-16T06:14:04Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M9VE1PE09RNXST33PT0ZTXPT","provider":"openai","to":"resolved"}
+{"at":"2026-12-16T06:14:04Z","change_type":"incident_resolved","component_id":null,"from":"monitoring","incident_id":"01M9WHGEF3X6GW7EP189WBZ7A3","provider":"openai","to":"resolved"}
+{"at":"2026-12-16T06:14:04Z","change_type":"incident_opened","component_id":null,"from":null,"incident_id":"01M9XP3AVEKE64AMNNWTR9T4TC","provider":"openai","to":"identified"}

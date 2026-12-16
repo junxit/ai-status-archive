@@ -2,31 +2,17 @@
   "active_incidents": [
     {
       "affected_components": [],
-      "id": "01M9VE1PE09RNXST33PT0ZTXPT",
+      "id": "01M9XP3AVEKE64AMNNWTR9T4TC",
       "impact": "minor",
-      "latest_update": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "latest_update_id": "01M9VNDMNCCQ8DXN7D8QAMHY0X",
-      "latest_update_sha12": "b4fcc5292d7c",
-      "name": "Delays opening and sharing files in ChatGPT",
+      "latest_update": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
+      "latest_update_id": "01M9Y90T4PKFY8NRZSRW29RK3T",
+      "latest_update_sha12": "66837c2acee6",
+      "name": "Some private plugin skills may not load in ChatGPT",
       "resolved_at": null,
-      "started_at": "2026-12-14T23:26:17Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-15T01:35:11Z",
-      "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
-    },
-    {
-      "affected_components": [],
-      "id": "01M9WHGEF3X6GW7EP189WBZ7A3",
-      "impact": "minor",
-      "latest_update": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "latest_update_id": "01M9WN2K2TH9C739QM2Y0K3Q9G",
-      "latest_update_sha12": "b4fcc5292d7c",
-      "name": "Elevated errors with Responses API background mode",
-      "resolved_at": null,
-      "started_at": "2026-12-15T09:46:00Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-15T10:52:01Z",
-      "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
+      "started_at": "2026-12-15T20:25:28Z",
+      "status": "identified",
+      "updated_at": "2026-12-16T01:56:12Z",
+      "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
     }
   ],
   "components": [
@@ -41,7 +27,7 @@
       "group": null,
       "id": "01JMXBNJXG1YMQPPCPCQX3MPA2",
       "name": "File uploads",
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -62,7 +48,7 @@
       "group": null,
       "id": "01JMXBNJXGV1T5GT2M9XA83XNG",
       "name": "Conversations",
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -139,7 +125,7 @@
       "group": null,
       "id": "01JP8CD9JR3HR6Y7G4Q75N4DVW",
       "name": "Responses",
-      "status": "degraded_performance",
+      "status": "operational",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -200,11 +186,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:f3860be917c1b7458c538cfacb25651eb1c4eade6556fff37f3c7da77d0ffbc4",
-    "elapsed_ms": 263,
+    "content_hash": "sha256:b600438df78c0be919f0ad4bbde494444071b873449d324ef29c431e95a12cec",
+    "elapsed_ms": 228,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-15T12:54:09Z",
+    "fetched_at": "2026-12-16T06:14:04Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
