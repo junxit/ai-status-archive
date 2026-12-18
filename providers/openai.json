@@ -1,5 +1,34 @@
 {
-  "active_incidents": [],
+  "active_incidents": [
+    {
+      "affected_components": [],
+      "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+      "impact": "minor",
+      "latest_update": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+      "latest_update_id": "01MA5CXH8F9PJAXXMGC6VVZMD0",
+      "latest_update_sha12": "070635f09437",
+      "name": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "resolved_at": null,
+      "started_at": "2026-12-18T16:21:52Z",
+      "status": "investigating",
+      "updated_at": "2026-12-18T20:19:01Z",
+      "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+    },
+    {
+      "affected_components": [],
+      "id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "impact": "minor",
+      "latest_update": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.",
+      "latest_update_id": "01MA5DH0KBHT291RHCJ8TH4NY2",
+      "latest_update_sha12": "26e947b47c1e",
+      "name": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "resolved_at": null,
+      "started_at": "2026-12-18T19:57:15Z",
+      "status": "monitoring",
+      "updated_at": "2026-12-18T20:29:37Z",
+      "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+    }
+  ],
   "components": [
     {
       "group": null,
@@ -33,7 +62,7 @@
       "group": null,
       "id": "01JMXBNJXGV1T5GT2M9XA83XNG",
       "name": "Conversations",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -47,7 +76,7 @@
       "group": null,
       "id": "01JMXBRMFE5ESNNV8JDHVCGSRD",
       "name": "Batch",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -103,14 +132,14 @@
       "group": null,
       "id": "01JNKS9D9S72PMP1938PVFFQN4",
       "name": "Compliance API",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
       "group": null,
       "id": "01JP8CD9JR3HR6Y7G4Q75N4DVW",
       "name": "Responses",
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -171,18 +200,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:bdaf4a64e045fcf0d3bc353baa3b7710f465a9804f453cce88639b31895341f3",
-    "elapsed_ms": 158,
+    "content_hash": "sha256:956860b478b6c6796ad2510d3125ad21b01f0c441094a685e8224cbe4353e74e",
+    "elapsed_ms": 269,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-18T16:11:12Z",
+    "fetched_at": "2026-12-18T20:30:32Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "All Systems Operational",
-    "indicator": "none"
+    "description": "Partial System Degradation",
+    "indicator": "minor"
   },
   "provider": "openai",
   "provider_name": "OpenAI",

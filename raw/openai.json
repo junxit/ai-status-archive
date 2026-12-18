@@ -15,7 +15,7 @@
       "name": "Responses",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 1,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -69,7 +69,7 @@
       "name": "Batch",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 7,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:03Z"
     },
     {
@@ -132,7 +132,7 @@
       "name": "Conversations",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 14,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -168,7 +168,7 @@
       "name": "Compliance API",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "position": 18,
-      "status": "operational",
+      "status": "degraded_performance",
       "updated_at": "2026-12-10T17:49:04Z"
     },
     {
@@ -217,14 +217,93 @@
       "updated_at": "2026-12-10T17:49:04Z"
     }
   ],
+  "incidents": [
+    {
+      "created_at": "2026-12-18T19:57:15Z",
+      "id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "body": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.",
+          "created_at": "2026-12-18T20:29:37Z",
+          "display_at": "2026-12-18T20:29:37Z",
+          "id": "01MA5DH0KBHT291RHCJ8TH4NY2",
+          "incident_id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+          "status": "monitoring",
+          "updated_at": "2026-12-18T20:29:37Z"
+        },
+        {
+          "body": "We’re continuing to investigate issues affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Calls to Dots may fail to connect, and incoming email to Dots and some notifications may be delayed.\n\nMobile subscription changes, including plan changes and cancellations, may take longer to appear in ChatGPT. Enterprise customers may experience delays before recent activity appears in the Compliance API.",
+          "created_at": "2026-12-18T20:09:31Z",
+          "display_at": "2026-12-18T20:09:31Z",
+          "id": "01MA5CC551H10AGYEF65E8M72Z",
+          "incident_id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+          "status": "investigating",
+          "updated_at": "2026-12-18T20:09:32Z"
+        },
+        {
+          "body": "We’re investigating an issue affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Incoming email to Dots and some notifications may also be delayed.",
+          "created_at": "2026-12-18T19:57:15Z",
+          "display_at": "2026-12-18T19:57:15Z",
+          "id": "01MA5BNV3QNDP4G9KJJNPBWP6F",
+          "incident_id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+          "status": "investigating",
+          "updated_at": "2026-12-18T19:57:16Z"
+        }
+      ],
+      "monitoring_at": "2026-12-18T20:29:37Z",
+      "name": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
+      "status": "monitoring",
+      "updated_at": "2026-12-18T20:29:37Z"
+    },
+    {
+      "created_at": "2026-12-18T16:21:52Z",
+      "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+          "created_at": "2026-12-18T20:19:01Z",
+          "display_at": "2026-12-18T20:19:01Z",
+          "id": "01MA5CXH8F9PJAXXMGC6VVZMD0",
+          "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+          "status": "investigating",
+          "updated_at": "2026-12-18T20:19:01Z"
+        },
+        {
+          "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+          "created_at": "2026-12-18T18:29:14Z",
+          "display_at": "2026-12-18T18:29:14Z",
+          "id": "01MA56K3G5YHS63HP0Z7VDB955",
+          "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+          "status": "resolved",
+          "updated_at": "2026-12-18T18:29:15Z"
+        },
+        {
+          "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+          "created_at": "2026-12-18T16:21:52Z",
+          "display_at": "2026-12-18T16:21:52Z",
+          "id": "01MA4ZBEMCJABWYMEKCG1023BX",
+          "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+          "status": "investigating",
+          "updated_at": "2026-12-18T16:21:53Z"
+        }
+      ],
+      "name": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
+      "status": "investigating",
+      "updated_at": "2026-12-18T20:19:01Z"
+    }
+  ],
   "page": {
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
-    "updated_at": "2026-12-10T17:49:04Z",
+    "updated_at": "2026-12-18T20:29:37Z",
     "url": "https://status.openai.com/"
   },
   "status": {
-    "description": "All Systems Operational",
-    "indicator": "none"
+    "description": "Partial System Degradation",
+    "indicator": "minor"
   }
 }
