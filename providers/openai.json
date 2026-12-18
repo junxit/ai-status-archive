@@ -4,14 +4,14 @@
       "affected_components": [],
       "id": "01MA37A2APHTRAC9CNQQN6MNJP",
       "impact": "none",
-      "latest_update": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available.",
-      "latest_update_id": "01MA3EYW8234JN67EYMR8N2YNT",
-      "latest_update_sha12": "a2a3fc6eec63",
+      "latest_update": "New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times than usual. We will provide further updates as our recovery efforts progress.",
+      "latest_update_id": "01MA3N9S1X79BX7H3N3VPRNB0V",
+      "latest_update_sha12": "4e74d48f1ceb",
       "name": "Issue creating new support requests",
       "resolved_at": null,
       "started_at": "2026-12-18T00:02:26Z",
       "status": "monitoring",
-      "updated_at": "2026-12-18T02:16:33Z",
+      "updated_at": "2026-12-18T04:06:59Z",
       "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
     }
   ],
@@ -186,11 +186,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:ee00fed23cbca136de1a18c61cbcb0a18c73fe9fc248c1d38184867a389fccad",
-    "elapsed_ms": 211,
+    "content_hash": "sha256:234cec6c31a181dc3da200bf41f488f10f9134ef216d02c6fb347b530113fb79",
+    "elapsed_ms": 182,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-18T03:51:34Z",
+    "fetched_at": "2026-12-18T10:05:50Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true

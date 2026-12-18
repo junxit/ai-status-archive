@@ -224,6 +224,15 @@
       "impact": "none",
       "incident_updates": [
         {
+          "body": "New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times than usual. We will provide further updates as our recovery efforts progress.",
+          "created_at": "2026-12-18T04:06:59Z",
+          "display_at": "2026-12-18T04:06:59Z",
+          "id": "01MA3N9S1X79BX7H3N3VPRNB0V",
+          "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+          "status": "monitoring",
+          "updated_at": "2026-12-18T04:06:59Z"
+        },
+        {
           "body": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available.",
           "created_at": "2026-12-18T02:16:33Z",
           "display_at": "2026-12-18T02:16:33Z",
@@ -264,13 +273,13 @@
       "name": "Issue creating new support requests",
       "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
       "status": "monitoring",
-      "updated_at": "2026-12-18T02:16:33Z"
+      "updated_at": "2026-12-18T04:06:59Z"
     }
   ],
   "page": {
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
-    "updated_at": "2026-12-18T02:16:33Z",
+    "updated_at": "2026-12-18T04:06:59Z",
     "url": "https://status.openai.com/"
   },
   "status": {
