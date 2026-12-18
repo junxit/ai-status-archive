@@ -217,10 +217,60 @@
       "updated_at": "2026-12-10T17:49:04Z"
     }
   ],
+  "incidents": [
+    {
+      "created_at": "2026-12-18T00:02:26Z",
+      "id": "01MA37A2APHTRAC9CNQQN6MNJP",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "body": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available.",
+          "created_at": "2026-12-18T02:16:33Z",
+          "display_at": "2026-12-18T02:16:33Z",
+          "id": "01MA3EYW8234JN67EYMR8N2YNT",
+          "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+          "status": "monitoring",
+          "updated_at": "2026-12-18T02:16:33Z"
+        },
+        {
+          "body": "We’ve applied a fix, and new support requests are being processed again. We’re monitoring to ensure full recovery and working through the backlog of requests affected by this incident.\n\nResponse times may be longer than usual while we address the backlog.",
+          "created_at": "2026-12-18T01:12:11Z",
+          "display_at": "2026-12-18T01:12:11Z",
+          "id": "01MA3B9NZGKXXY00RSCBKXY1ED",
+          "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+          "status": "monitoring",
+          "updated_at": "2026-12-18T01:12:11Z"
+        },
+        {
+          "body": "We’ve identified the issue preventing new support cases from being created and are working to restore service. Please continue to email [support@openai.com](mailto:support@openai.com) for assistance. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
+          "created_at": "2026-12-18T00:31:50Z",
+          "display_at": "2026-12-18T00:31:50Z",
+          "id": "01MA38ZTCCKTDJNBANPC1CAGGD",
+          "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+          "status": "identified",
+          "updated_at": "2026-12-18T00:31:50Z"
+        },
+        {
+          "body": "We’re investigating an issue that is preventing new support cases from being created.\n\nIn the meantime, please send support requests to **[support@openai.com](mailto:support@openai.com)**. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
+          "created_at": "2026-12-18T00:02:26Z",
+          "display_at": "2026-12-18T00:02:26Z",
+          "id": "01MA37A2BQQA6Y250N17H9VVY3",
+          "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+          "status": "investigating",
+          "updated_at": "2026-12-18T00:02:26Z"
+        }
+      ],
+      "monitoring_at": "2026-12-18T01:12:11Z",
+      "name": "Issue creating new support requests",
+      "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
+      "status": "monitoring",
+      "updated_at": "2026-12-18T02:16:33Z"
+    }
+  ],
   "page": {
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
-    "updated_at": "2026-12-10T17:49:04Z",
+    "updated_at": "2026-12-18T02:16:33Z",
     "url": "https://status.openai.com/"
   },
   "status": {
