@@ -1,12 +1,29 @@
 {
-  "active_incidents": [],
+  "active_incidents": [
+    {
+      "affected_components": [
+        "rwppv331jlwc"
+      ],
+      "id": "km1ylh66ddcx",
+      "impact": "minor",
+      "latest_update": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
+      "latest_update_id": "bpfg9qtxwpfl",
+      "latest_update_sha12": "f3b6299dd899",
+      "name": "Some users unable to sign in with Apple on the Claude iOS app",
+      "resolved_at": null,
+      "started_at": "2026-12-19T17:55:43Z",
+      "status": "investigating",
+      "updated_at": "2026-12-19T17:55:43Z",
+      "url": "https://stspg.io/l42xrw8rf59h"
+    }
+  ],
   "components": [
     {
       "group": null,
       "id": "0qbwn08sd68x",
       "name": "Claude Console (platform.claude.com)",
       "status": "operational",
-      "updated_at": "2026-11-13T11:05:23Z"
+      "updated_at": "2026-12-02T05:10:19Z"
     },
     {
       "group": null,
@@ -27,7 +44,7 @@
       "id": "bpp5gb3hpjcl",
       "name": "Claude Cowork",
       "status": "operational",
-      "updated_at": "2026-11-27T10:40:12Z"
+      "updated_at": "2026-12-18T15:32:27Z"
     },
     {
       "group": "Claude on Cloud Platforms",
@@ -41,14 +58,14 @@
       "id": "k8w3r06qmzrp",
       "name": "Claude API (api.anthropic.com)",
       "status": "operational",
-      "updated_at": "2026-11-27T10:40:12Z"
+      "updated_at": "2026-12-18T15:32:27Z"
     },
     {
       "group": null,
       "id": "rwppv331jlwc",
       "name": "claude.ai",
-      "status": "operational",
-      "updated_at": "2026-11-30T20:45:25Z"
+      "status": "degraded_performance",
+      "updated_at": "2026-12-19T17:55:43Z"
     },
     {
       "group": "Claude on Cloud Platforms",
@@ -62,22 +79,22 @@
       "id": "yyzkbfz2thpt",
       "name": "Claude Code",
       "status": "operational",
-      "updated_at": "2026-11-27T10:40:12Z"
+      "updated_at": "2026-12-18T15:32:27Z"
     }
   ],
   "fetch": {
-    "content_hash": "sha256:92779bde296e27ec36555a9cbff6b9073f8d37f8f9048d846929a49858920e4e",
-    "elapsed_ms": 93,
+    "content_hash": "sha256:1ee2e8d6870118632d3d9dc11ac6b97ea80b1f8b846bdc87655360d5320c60be",
+    "elapsed_ms": 16,
     "error": null,
-    "etag": "W/\"d5a7aee0b61135dc007961a2a8925af1\"",
-    "fetched_at": "2026-11-30T22:06:45Z",
+    "etag": "W/\"df8468b9df7695385650e59c9445dc90\"",
+    "fetched_at": "2026-12-19T18:48:06Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "All Systems Operational",
-    "indicator": "none"
+    "description": "Partially Degraded Service",
+    "indicator": "minor"
   },
   "provider": "anthropic",
   "provider_name": "Anthropic",
