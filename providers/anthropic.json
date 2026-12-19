@@ -6,14 +6,14 @@
       ],
       "id": "km1ylh66ddcx",
       "impact": "minor",
-      "latest_update": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
-      "latest_update_id": "bpfg9qtxwpfl",
-      "latest_update_sha12": "f3b6299dd899",
+      "latest_update": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible.",
+      "latest_update_id": "8f2ffw4y7ks5",
+      "latest_update_sha12": "3c9b0beea99b",
       "name": "Some users unable to sign in with Apple on the Claude iOS app",
       "resolved_at": null,
       "started_at": "2026-12-19T17:55:43Z",
       "status": "investigating",
-      "updated_at": "2026-12-19T17:55:43Z",
+      "updated_at": "2026-12-19T19:56:07Z",
       "url": "https://stspg.io/l42xrw8rf59h"
     }
   ],
@@ -83,11 +83,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:1ee2e8d6870118632d3d9dc11ac6b97ea80b1f8b846bdc87655360d5320c60be",
-    "elapsed_ms": 16,
+    "content_hash": "sha256:355fe11b68454a5c5d88b33a0fc60e4051ea7763fc35f3b3bc289fd6a1533583",
+    "elapsed_ms": 154,
     "error": null,
-    "etag": "W/\"df8468b9df7695385650e59c9445dc90\"",
-    "fetched_at": "2026-12-19T18:48:06Z",
+    "etag": "W/\"c6d747a0cf735f671aa3b31fe6270cb8\"",
+    "fetched_at": "2026-12-19T21:44:44Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true

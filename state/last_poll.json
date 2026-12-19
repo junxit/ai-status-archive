@@ -1,25 +1,25 @@
 {
-  "heartbeat_committed_at": "2026-12-19T18:48:04Z",
-  "polled_at": "2026-12-19T18:48:04Z",
+  "heartbeat_committed_at": "2026-12-19T21:44:42Z",
+  "polled_at": "2026-12-19T21:44:42Z",
   "providers": {
     "anthropic": {
       "consecutive_failures": 0,
-      "content_hash": "sha256:1ee2e8d6870118632d3d9dc11ac6b97ea80b1f8b846bdc87655360d5320c60be",
-      "fetched_at": "2026-12-19T18:48:06Z",
+      "content_hash": "sha256:355fe11b68454a5c5d88b33a0fc60e4051ea7763fc35f3b3bc289fd6a1533583",
+      "fetched_at": "2026-12-19T21:44:44Z",
       "last_outcome": "changed",
       "ok": true
     },
     "google": {
       "consecutive_failures": 0,
       "content_hash": "sha256:3dcc04e50ebc7802a6987d6ab075200bb07c9f11d0b4c5b12ba8642aeee1f682",
-      "fetched_at": "2026-12-19T18:48:08Z",
+      "fetched_at": "2026-12-19T21:44:45Z",
       "last_outcome": "unchanged",
       "ok": true
     },
     "openai": {
       "consecutive_failures": 0,
       "content_hash": "sha256:bdaf4a64e045fcf0d3bc353baa3b7710f465a9804f453cce88639b31895341f3",
-      "fetched_at": "2026-12-19T18:48:05Z",
+      "fetched_at": "2026-12-19T21:44:42Z",
       "last_outcome": "unchanged",
       "ok": true
     }
