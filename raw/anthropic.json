@@ -188,6 +188,26 @@
               "old_status": "degraded_performance"
             }
           ],
+          "body": "Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes.",
+          "created_at": "2026-12-20T04:11:30.596Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-20T04:11:30.596Z",
+          "id": "v43y8pd318mn",
+          "incident_id": "km1ylh66ddcx",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-20T04:11:30.596Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "rwppv331jlwc",
+              "name": "claude.ai",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
           "body": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible.",
           "created_at": "2026-12-19T19:56:07.584Z",
           "custom_tweet": null,
@@ -223,19 +243,19 @@
       "monitoring_at": null,
       "name": "Some users unable to sign in with Apple on the Claude iOS app",
       "page_id": "tymt9n04zgry",
-      "reminder_intervals": null,
+      "reminder_intervals": "[]",
       "resolved_at": null,
       "shortlink": "https://stspg.io/l42xrw8rf59h",
       "started_at": "2026-12-19T17:55:43.002Z",
       "status": "investigating",
-      "updated_at": "2026-12-19T19:56:07.586Z"
+      "updated_at": "2026-12-20T04:11:30.598Z"
     }
   ],
   "page": {
     "id": "tymt9n04zgry",
     "name": "Claude",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-19T21:06:10.785Z",
+    "updated_at": "2026-12-20T04:11:30.614Z",
     "url": "https://status.claude.com"
   },
   "scheduled_maintenances": [],
