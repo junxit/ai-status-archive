@@ -122,6 +122,13 @@
     },
     {
       "group": null,
+      "id": "01JSG1XMJ9RVJJQ0E85NVSJ2AZ",
+      "name": "Agent",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
       "id": "01JSM5RTJWHRWDTS6Q604VEW3B",
       "name": "Login",
       "status": "operational",
@@ -136,6 +143,34 @@
     },
     {
       "group": null,
+      "id": "01JVCV8YSWZFRSM1G5CVP253SK",
+      "name": "Codex on Web",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01K6TVGGGDCP0PPGCHXAG3AQX8",
+      "name": "Plugins",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01KKAD7C71MCCH3FTREMJH4AAS",
+      "name": "FedRAMP",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01KMKFAMWKNQ84Z1766MV08ZDE",
+      "name": "CLI",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
       "id": "01KMKFAMWKQ81YWSE1Z18R6VHR",
       "name": "Codex in ChatGPT Desktop",
       "status": "operational",
@@ -143,8 +178,57 @@
     },
     {
       "group": null,
+      "id": "01KMP3KP5M8X0EBTVW6KN327EE",
+      "name": "VS Code extension",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01KMP3KP5MGE23B80K1EK4S8PV",
+      "name": "Codex API",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01KTQBYVARFJ5KMCSECM06VKCF",
+      "name": "Ads Manager",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01KVR95C58GGWHV7RYBT32NP11",
+      "name": "Ads API",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
       "id": "01KX45G1SH21AX5DT93D4HMF0P",
       "name": "ChatGPT Work",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01KX45G1SHQQ9DTAX9S4W7FV8G",
+      "name": "Sites",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01M3Q6NERHS4BG0HQ85VAR1SRH",
+      "name": "Space",
+      "status": "operational",
+      "updated_at": "2026-12-10T17:49:04Z"
+    },
+    {
+      "group": null,
+      "id": "01M3Q6NERHVE2WPPAQRHBAC6XB",
+      "name": "Dots",
       "status": "operational",
       "updated_at": "2026-12-10T17:49:04Z"
     },
@@ -171,11 +255,11 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:bdaf4a64e045fcf0d3bc353baa3b7710f465a9804f453cce88639b31895341f3",
-    "elapsed_ms": 276,
+    "content_hash": "sha256:21a60bc6f4e07b0c1bade6d6074f9105e167db14db9fdd247c52422caa546bb6",
+    "elapsed_ms": 181,
     "error": null,
     "etag": null,
-    "fetched_at": "2026-12-18T23:50:32Z",
+    "fetched_at": "2026-12-21T17:17:30Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
