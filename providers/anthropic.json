@@ -1,22 +1,5 @@
 {
-  "active_incidents": [
-    {
-      "affected_components": [
-        "rwppv331jlwc"
-      ],
-      "id": "69zc2j27fhhf",
-      "impact": "minor",
-      "latest_update": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doesn't work.",
-      "latest_update_id": "fvnjbn1khd3j",
-      "latest_update_sha12": "d6a8f0cd7335",
-      "name": "Some purchases in the Claude iOS app failed or were delayed",
-      "resolved_at": null,
-      "started_at": "2026-12-31T17:31:41Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-31T19:32:16Z",
-      "url": "https://stspg.io/zl2sv0ql20c3"
-    }
-  ],
+  "active_incidents": [],
   "components": [
     {
       "group": null,
@@ -64,8 +47,8 @@
       "group": null,
       "id": "rwppv331jlwc",
       "name": "claude.ai",
-      "status": "degraded_performance",
-      "updated_at": "2026-12-31T17:31:41Z"
+      "status": "operational",
+      "updated_at": "2027-01-01T03:19:08Z"
     },
     {
       "group": "Claude on Cloud Platforms",
@@ -83,18 +66,18 @@
     }
   ],
   "fetch": {
-    "content_hash": "sha256:9a2e1103c745723dd39bbb3515e5ae1e78655aec4b1beebb13fb509472a7a4ea",
-    "elapsed_ms": 89,
+    "content_hash": "sha256:92779bde296e27ec36555a9cbff6b9073f8d37f8f9048d846929a49858920e4e",
+    "elapsed_ms": 30,
     "error": null,
-    "etag": "W/\"cb09af3762cfe7eb173b94b572f834b3\"",
-    "fetched_at": "2026-12-31T21:50:58Z",
+    "etag": "W/\"1a247a6f6e2b8400aafede9e54cd304b\"",
+    "fetched_at": "2027-01-01T09:51:49Z",
     "http_status": 200,
     "last_modified": null,
     "ok": true
   },
   "overall": {
-    "description": "Partially Degraded Service",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   },
   "provider": "anthropic",
   "provider_name": "Anthropic",

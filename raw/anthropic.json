@@ -12,8 +12,8 @@
       "position": 1,
       "showcase": true,
       "start_date": "2023-07-11",
-      "status": "degraded_performance",
-      "updated_at": "2026-12-31T17:31:41.712Z"
+      "status": "operational",
+      "updated_at": "2027-01-01T03:19:08.461Z"
     },
     {
       "created_at": "2026-11-09T18:33:14.695Z",
@@ -156,111 +156,17 @@
       "updated_at": "2026-11-09T18:33:14.270Z"
     }
   ],
-  "incidents": [
-    {
-      "components": [
-        {
-          "created_at": "2023-07-11T17:52:24.275Z",
-          "description": null,
-          "group": false,
-          "group_id": null,
-          "id": "rwppv331jlwc",
-          "name": "claude.ai",
-          "only_show_if_degraded": false,
-          "page_id": "tymt9n04zgry",
-          "position": 1,
-          "showcase": true,
-          "start_date": "2023-07-11",
-          "status": "degraded_performance",
-          "updated_at": "2026-12-31T17:31:41.712Z"
-        }
-      ],
-      "created_at": "2026-12-31T17:31:41.659Z",
-      "id": "69zc2j27fhhf",
-      "impact": "minor",
-      "incident_updates": [
-        {
-          "affected_components": [
-            {
-              "code": "rwppv331jlwc",
-              "name": "claude.ai",
-              "new_status": "degraded_performance",
-              "old_status": "degraded_performance"
-            }
-          ],
-          "body": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doesn't work.",
-          "created_at": "2026-12-31T19:32:16.828Z",
-          "custom_tweet": null,
-          "deliver_notifications": true,
-          "display_at": "2026-12-31T19:32:16.828Z",
-          "id": "fvnjbn1khd3j",
-          "incident_id": "69zc2j27fhhf",
-          "status": "monitoring",
-          "tweet_id": null,
-          "updated_at": "2026-12-31T19:32:16.828Z"
-        },
-        {
-          "affected_components": [
-            {
-              "code": "rwppv331jlwc",
-              "name": "claude.ai",
-              "new_status": "degraded_performance",
-              "old_status": "degraded_performance"
-            }
-          ],
-          "body": "Purchase failures in the Claude iOS app have stopped, but a small share of new purchases are still delayed, and some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
-          "created_at": "2026-12-31T18:21:26.339Z",
-          "custom_tweet": null,
-          "deliver_notifications": true,
-          "display_at": "2026-12-31T18:21:26.339Z",
-          "id": "gh3bjkvshpsg",
-          "incident_id": "69zc2j27fhhf",
-          "status": "monitoring",
-          "tweet_id": null,
-          "updated_at": "2026-12-31T18:21:26.339Z"
-        },
-        {
-          "affected_components": [
-            {
-              "code": "rwppv331jlwc",
-              "name": "claude.ai",
-              "new_status": "degraded_performance",
-              "old_status": "operational"
-            }
-          ],
-          "body": "From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
-          "created_at": "2026-12-31T17:31:41.771Z",
-          "custom_tweet": null,
-          "deliver_notifications": true,
-          "display_at": "2026-12-31T17:31:41.771Z",
-          "id": "9tpmc0zb7rhf",
-          "incident_id": "69zc2j27fhhf",
-          "status": "monitoring",
-          "tweet_id": null,
-          "updated_at": "2026-12-31T17:31:41.771Z"
-        }
-      ],
-      "monitoring_at": "2026-12-31T17:31:41.771Z",
-      "name": "Some purchases in the Claude iOS app failed or were delayed",
-      "page_id": "tymt9n04zgry",
-      "reminder_intervals": null,
-      "resolved_at": null,
-      "shortlink": "https://stspg.io/zl2sv0ql20c3",
-      "started_at": "2026-12-31T17:31:41.649Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-31T19:32:16.830Z"
-    }
-  ],
+  "incidents": [],
   "page": {
     "id": "tymt9n04zgry",
     "name": "Claude",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-31T21:44:44.066Z",
+    "updated_at": "2027-01-01T07:34:39.624Z",
     "url": "https://status.claude.com"
   },
   "scheduled_maintenances": [],
   "status": {
-    "description": "Partially Degraded Service",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   }
 }
